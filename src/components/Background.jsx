@@ -1,3 +1,5 @@
+import React from 'react'
+
 export default function Background(){
-    return (<div style="backgroundColor: red;"></div>)
+    return (<div className='blankBackground'></div>)
 }
